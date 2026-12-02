@@ -58,6 +58,8 @@ footer { margin-top: 48px; color: var(--muted); font-size: .9rem; }
   Karta Urządzenia odczytuje poziom baterii podłączonych urządzeń – myszek, klawiatur i słuchawek Logitech, padów oraz urządzeń
   Bluetooth, takich jak słuchawki czy telefon – i pamięta ostatni odczyt (nazwa urządzenia, poziom, godzina). Do urządzeń trafiają
   wyłącznie pytania o baterię i nazwę; nic nie jest w nich zmieniane ani nigdzie wysyłane.
+  Opcja Czaty AI odczytuje z plików sesji Claude Code na tym komputerze wyłącznie liczby – ile tokenów zużyły odpowiedzi,
+  kiedy trafiono na limit i kiedy minie – nigdy treści rozmów; nic z tego nie jest zapisywane ani wysyłane.
   Korektor słucha dźwięku z głośników tylko wtedy, gdy jego paski są widoczne, liczy poziomy w pamięci i niczego nie nagrywa ani nie zapisuje.</p>
   <p>Klip głosem, jeśli go włączysz, słucha mikrofonu i na Twoim komputerze rozpoznaje tylko kilka komend, takich jak „klipuj to”.
   Dźwięk jest analizowany w pamięci: nic nie jest nagrywane, zapisywane ani wysyłane.</p>
@@ -110,7 +112,8 @@ footer { margin-top: 48px; color: var(--muted); font-size: .9rem; }
     and your Steam Web API key and SteamID if you add a key) and Community Dragon (League of Legends icon IDs).
     The equalizer analyses speaker output in memory and records nothing. The Devices tab reads the battery level of connected devices
     (Logitech mice, keyboards and headsets, game pads, and Bluetooth devices such as headphones or a phone) and keeps the last reading
-    locally; the devices are only asked for their battery and name, nothing on them is changed and nothing is sent. Clip by voice, if you turn it on, listens to the microphone and
+    locally; the devices are only asked for their battery and name, nothing on them is changed and nothing is sent. The AI chats option reads only numbers from Claude Code's session files on your PC –
+    reply token counts, when a limit was hit and when it resets – never the conversations; none of it is saved or sent. Clip by voice, if you turn it on, listens to the microphone and
     recognises a few commands on your PC; the audio is processed in memory and never recorded, saved or sent. For clips (on
     unless you turn them off in the settings), while a game is in front it keeps the game's last seconds in memory (its window, the speakers' sound and,
     if you turn it on, the microphone); outside games, with "Clips outside games" on (the default), it does the same with the screen that has
